@@ -1,0 +1,21 @@
+# Node dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.eslintcache
+
+# Python dependencies and caches
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/venv/
+backend/.env
+backend/.pytest_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Any random IDE folders
+.vscode/
+.idea/

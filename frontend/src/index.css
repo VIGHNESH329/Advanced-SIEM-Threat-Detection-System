@@ -1,0 +1,54 @@
+:root {
+  --bg-main: #050505;
+  --bg-panel: #0e1015;
+  --bg-dark: #000000;
+  
+  --panel-border: #1f2937;
+  
+  --text-main: #e2e8f0;
+  --text-muted: #64748b;
+  
+  --accent-blue: #3b82f6;
+  --accent-cyan: #00f0ff;
+  
+  --severity-crit: #ff0055;
+  --severity-high: #ff8c00;
+  --severity-med: #facc15;
+  --severity-low: #00f0ff;
+  
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
