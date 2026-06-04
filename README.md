@@ -22,16 +22,6 @@ It consists of a Python-based core detection engine that actively analyzes netwo
 
 ---
 
-## 📸 Screenshots
-
-*(Add your screenshots here before pushing to GitHub. You can take a screenshot of your running dashboard and place it in a `docs/` folder!)*
-
-<div align="center">
-  <img src="docs/dashboard-preview.png" alt="SIEM Dashboard Overview" width="800"/>
-  <p><i>Real-time SOC Dashboard displaying the Live Feed, Threat Matrix, and Alert Logs</i></p>
-</div>
-
----
 
 ## 🏗️ Architecture Stack
 
